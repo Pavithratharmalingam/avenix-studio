@@ -8,7 +8,7 @@ const projects = [
             "A smart product price comparison platform with a clean shopping experience.",
         tech: "React.js · CSS · Firebase",
         color: "project-one",
-        image: "/images/project1.png",
+        image: "/Images/project1.png",
     },
     {
         number: "02",
@@ -18,7 +18,7 @@ const projects = [
             "A simple and efficient platform to manage employee information and teams.",
         tech: "HTML · CSS · JavaScript",
         color: "project-two",
-        image: "/images/project2.png",
+        image: "/Images/project2.png",
     },
     {
         number: "03",
@@ -28,7 +28,7 @@ const projects = [
             "A modern responsive website designed for a collaborative workspace brand.",
         tech: "HTML · CSS · JavaScript",
         color: "project-three",
-        image: "/images/project3.png",
+        image: "/Images/project3.png",
     },
     {
         number: "04",
@@ -38,7 +38,7 @@ const projects = [
             "A modern food ordering platform with an intuitive interface for exploring restaurants and ordering food.",
         tech: "React.js · CSS · JavaScript",
         color: "project-four",
-        image: "/images/project4.png",
+        image: "/Images/project4.png",
     },
 ];
 
